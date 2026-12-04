@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-10T23:43:55+00:00",
+ "generated_at": "2026-12-04T08:18:17+00:00",
  "focus_system": "HonorHealth",
- "release_id": "2026-11-10",
+ "release_id": "2026-12-04",
  "source": "cms",
  "market": "Phoenix metro acute-care hospitals (Maricopa + Pinal counties)",
  "reporting_periods": {
-  "H_HSP_RATING_9_10": "10/01/2024 to 09/30/2025",
-  "H_RECMND_DY": "10/01/2024 to 09/30/2025",
-  "H_STAR_RATING": "10/01/2024 to 09/30/2025",
+  "H_HSP_RATING_9_10": "01/01/2025 to 12/31/2025",
+  "H_RECMND_DY": "01/01/2025 to 12/31/2025",
+  "H_STAR_RATING": "01/01/2025 to 12/31/2025",
   "READM_30_HF": "07/01/2023 to 06/30/2025",
   "READM_30_PN": "07/01/2023 to 06/30/2025"
  },
- "summary": "HonorHealth is ahead of the Phoenix-market average on 6 of 6 benchmarked CMS measures (8 hospitals vs 38 in market), ranking #2 to #4 of 6 health systems. Mayo Clinic leads every measure, so the system-level margin is narrow; the opportunity is concentrated in specific campuses.\n\nStrengths:\n- HonorHealth Scottsdale Thompson Peak Medical Center: CMS Overall Star Rating 5 (rank 1 of 31)\n- HonorHealth Scottsdale Thompson Peak Medical Center: Heart Failure 30-Day Readmit (%) 19.4 (rank 1 of 31)\n- HonorHealth Sonoran Crossing Medical Center: Rated Hospital 9-10 (%) 86 (rank 2 of 38)\n\nGaps to address:\n- HonorHealth Tempe Medical Center: Rated Hospital 9-10 (%) 52 vs market 69.34 (rank 37 of 38)\n- HonorHealth Tempe Medical Center: Would Definitely Recommend (%) 53 vs market 69.58 (rank 37 of 38)\n- HonorHealth Tempe Medical Center: Heart Failure 30-Day Readmit (%) 22.1 vs market 20.82 (rank 28 of 31)\n\nData quality: 26 checks passed, 0 warnings, 0 failures.",
+ "summary": "HonorHealth is ahead of the Phoenix-market average on 6 of 6 benchmarked CMS measures (8 hospitals vs 38 in market), ranking #2 to #4 of 6 health systems. Mayo Clinic leads every measure, so the system-level margin is narrow; the opportunity is concentrated in specific campuses.\n\nStrengths:\n- HonorHealth Scottsdale Thompson Peak Medical Center: CMS Overall Star Rating 5 (rank 1 of 31)\n- HonorHealth Scottsdale Thompson Peak Medical Center: Heart Failure 30-Day Readmit (%) 19.4 (rank 1 of 31)\n- HonorHealth Sonoran Crossing Medical Center: Rated Hospital 9-10 (%) 85 (rank 2 of 38)\n\nGaps to address:\n- HonorHealth Tempe Medical Center: Rated Hospital 9-10 (%) 53 vs market 69 (rank 37 of 38)\n- HonorHealth Tempe Medical Center: HCAHPS Patient Experience Star 1 vs market 2.69 (rank 33 of 36)\n- HonorHealth Tempe Medical Center: Heart Failure 30-Day Readmit (%) 22.1 vs market 20.82 (rank 28 of 31)\n\nAlerts: 35 hospital-measure moves exceeded thresholds since last release.\nData quality: 26 checks passed, 0 warnings, 0 failures.",
  "summary_method": "template",
  "measures": [
   {
@@ -63,20 +63,20 @@
    "label": "Rated Hospital 9-10 (%)",
    "unit": "pct",
    "higher_is_better": true,
-   "focus_avg": 71.25,
-   "market_avg": 69.34,
-   "gap_vs_market": 1.91,
+   "focus_avg": 71.63,
+   "market_avg": 69.0,
+   "gap_vs_market": 2.63,
    "focus_rank_among_systems": 4,
    "systems_compared": 6,
    "leader_system": "Mayo Clinic",
    "leader_avg": 91.0,
    "system_avgs": {
     "Mayo Clinic": 91.0,
-    "Dignity Health": 75.4,
-    "Valleywise Health": 74.0,
-    "HonorHealth": 71.25,
-    "Banner Health": 64.54,
-    "Abrazo (Tenet)": 56.25
+    "Dignity Health": 73.6,
+    "Valleywise Health": 73.0,
+    "HonorHealth": 71.63,
+    "Banner Health": 64.08,
+    "Abrazo (Tenet)": 56.0
    }
   },
   {
@@ -84,20 +84,20 @@
    "label": "Would Definitely Recommend (%)",
    "unit": "pct",
    "higher_is_better": true,
-   "focus_avg": 71.75,
-   "market_avg": 69.58,
-   "gap_vs_market": 2.17,
-   "focus_rank_among_systems": 4,
+   "focus_avg": 72.38,
+   "market_avg": 69.61,
+   "gap_vs_market": 2.77,
+   "focus_rank_among_systems": 3,
    "systems_compared": 6,
    "leader_system": "Mayo Clinic",
    "leader_avg": 93.0,
    "system_avgs": {
     "Mayo Clinic": 93.0,
-    "Dignity Health": 75.6,
-    "Valleywise Health": 72.0,
-    "HonorHealth": 71.75,
-    "Banner Health": 65.08,
-    "Abrazo (Tenet)": 53.25
+    "Dignity Health": 75.2,
+    "HonorHealth": 72.38,
+    "Valleywise Health": 71.0,
+    "Banner Health": 65.38,
+    "Abrazo (Tenet)": 52.25
    }
   },
   {
@@ -105,9 +105,9 @@
    "label": "HCAHPS Patient Experience Star",
    "unit": "stars",
    "higher_is_better": true,
-   "focus_avg": 2.88,
-   "market_avg": 2.83,
-   "gap_vs_market": 0.05,
+   "focus_avg": 2.75,
+   "market_avg": 2.69,
+   "gap_vs_market": 0.06,
    "focus_rank_among_systems": 4,
    "systems_compared": 6,
    "leader_system": "Mayo Clinic",
@@ -116,8 +116,8 @@
     "Mayo Clinic": 5.0,
     "Dignity Health": 3.25,
     "Valleywise Health": 3.0,
-    "HonorHealth": 2.88,
-    "Banner Health": 2.46,
+    "HonorHealth": 2.75,
+    "Banner Health": 2.23,
     "Abrazo (Tenet)": 1.5
    }
   },
@@ -197,21 +197,21 @@
      "v": 68.0,
      "n": null,
      "lv": false,
-     "rank": 25,
+     "rank": 23,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 68.0,
+     "v": 67.0,
      "n": null,
      "lv": false,
-     "rank": 25,
+     "rank": 26,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 1209,
+     "n": 1135,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -245,24 +245,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 72.0,
+     "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 18,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 72.0,
+     "v": 70.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 22,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 576,
+     "n": 633,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -296,24 +296,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 58.0,
+     "v": 61.0,
      "n": null,
      "lv": false,
-     "rank": 31,
+     "rank": 28,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 57.0,
+     "v": 61.0,
      "n": null,
      "lv": false,
-     "rank": 31,
+     "rank": 28,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 488,
+     "n": 494,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -347,24 +347,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 74.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
      "rank": 12,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 72.0,
+     "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 20,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 783,
+     "n": 802,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -398,24 +398,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 73.0,
+     "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 14,
+     "rank": 18,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 75.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 11,
+     "rank": 13,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 712,
+     "n": 732,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -449,14 +449,14 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 58.0,
+     "v": 61.0,
      "n": null,
      "lv": false,
-     "rank": 31,
+     "rank": 28,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 54.0,
+     "v": 55.0,
      "n": null,
      "lv": false,
      "rank": 35,
@@ -464,9 +464,9 @@
     },
     "H_STAR_RATING": {
      "v": 1.0,
-     "n": 325,
+     "n": 317,
      "lv": false,
-     "rank": 35,
+     "rank": 33,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -503,21 +503,21 @@
      "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 19,
+     "rank": 18,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 72.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 13,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 476,
+     "n": 464,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -551,24 +551,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 52.0,
-     "n": null,
-     "lv": false,
-     "rank": 37,
-     "of": 38
-    },
-    "H_RECMND_DY": {
      "v": 53.0,
      "n": null,
      "lv": false,
      "rank": 37,
      "of": 38
     },
-    "H_STAR_RATING": {
-     "v": 2.0,
-     "n": 125,
+    "H_RECMND_DY": {
+     "v": 56.0,
+     "n": null,
      "lv": false,
-     "rank": 24,
+     "rank": 34,
+     "of": 38
+    },
+    "H_STAR_RATING": {
+     "v": 1.0,
+     "n": 122,
+     "lv": false,
+     "rank": 33,
      "of": 36
     },
     "READM_30_HF": {
@@ -595,24 +595,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 76.0,
+     "v": 74.0,
+     "n": null,
+     "lv": false,
+     "rank": 9,
+     "of": 38
+    },
+    "H_RECMND_DY": {
+     "v": 75.0,
      "n": null,
      "lv": false,
      "rank": 10,
      "of": 38
     },
-    "H_RECMND_DY": {
-     "v": 77.0,
-     "n": null,
-     "lv": false,
-     "rank": 8,
-     "of": 38
-    },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 431,
+     "n": 447,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -646,24 +646,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 58.0,
+     "v": 57.0,
      "n": null,
      "lv": false,
-     "rank": 31,
+     "rank": 33,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 62.0,
+     "v": 60.0,
      "n": null,
      "lv": false,
-     "rank": 27,
+     "rank": 29,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 884,
+     "n": 954,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -700,21 +700,21 @@
      "v": 57.0,
      "n": null,
      "lv": false,
-     "rank": 35,
+     "rank": 33,
      "of": 38
     },
     "H_RECMND_DY": {
      "v": 58.0,
      "n": null,
      "lv": false,
-     "rank": 30,
+     "rank": 31,
      "of": 38
     },
     "H_STAR_RATING": {
-     "v": 2.0,
-     "n": 1116,
+     "v": 1.0,
+     "n": 1080,
      "lv": false,
-     "rank": 24,
+     "rank": 33,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -748,22 +748,22 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 72.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 12,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 70.0,
+     "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 24,
+     "rank": 20,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 192,
+     "n": 194,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -778,24 +778,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 60.0,
+     "v": 58.0,
      "n": null,
      "lv": false,
-     "rank": 28,
+     "rank": 32,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 54.0,
+     "v": 52.0,
      "n": null,
      "lv": false,
-     "rank": 35,
+     "rank": 37,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 557,
+     "n": 555,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -829,24 +829,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 71.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 19,
+     "rank": 12,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 72.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 13,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 560,
+     "n": 583,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -880,24 +880,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 61.0,
+     "v": 60.0,
      "n": null,
      "lv": false,
-     "rank": 27,
+     "rank": 30,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 57.0,
+     "v": 60.0,
      "n": null,
      "lv": false,
-     "rank": 31,
+     "rank": 29,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 695,
+     "n": 713,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -931,14 +931,14 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 57.0,
+     "v": 56.0,
      "n": null,
      "lv": false,
      "rank": 35,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 57.0,
+     "v": 58.0,
      "n": null,
      "lv": false,
      "rank": 31,
@@ -946,9 +946,9 @@
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 1165,
+     "n": 1101,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -982,24 +982,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 72.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 12,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 72.0,
+     "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 16,
+     "rank": 13,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 558,
+     "n": 613,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1036,21 +1036,21 @@
      "v": 59.0,
      "n": null,
      "lv": false,
-     "rank": 30,
+     "rank": 31,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 59.0,
+     "v": 58.0,
      "n": null,
      "lv": false,
-     "rank": 29,
+     "rank": 31,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 865,
+     "n": 897,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1084,24 +1084,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 58.0,
-     "n": null,
-     "lv": false,
-     "rank": 31,
-     "of": 38
-    },
-    "H_RECMND_DY": {
      "v": 56.0,
      "n": null,
      "lv": false,
-     "rank": 34,
+     "rank": 35,
+     "of": 38
+    },
+    "H_RECMND_DY": {
+     "v": 55.0,
+     "n": null,
+     "lv": false,
+     "rank": 35,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 1617,
+     "n": 1718,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1150,7 +1150,7 @@
     },
     "H_STAR_RATING": {
      "v": 5.0,
-     "n": 1947,
+     "n": 2138,
      "lv": false,
      "rank": 1,
      "of": 36
@@ -1189,21 +1189,21 @@
      "v": 71.0,
      "n": null,
      "lv": false,
-     "rank": 19,
+     "rank": 18,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 71.0,
+     "v": 70.0,
      "n": null,
      "lv": false,
-     "rank": 21,
+     "rank": 22,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 913,
+     "n": 866,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1237,22 +1237,22 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 77.0,
+     "v": 76.0,
      "n": null,
      "lv": false,
      "rank": 8,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 81.0,
+     "v": 79.0,
      "n": null,
      "lv": false,
-     "rank": 5,
+     "rank": 7,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 150,
+     "n": 147,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -1267,24 +1267,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 73.0,
+     "v": 72.0,
      "n": null,
      "lv": false,
-     "rank": 14,
+     "rank": 17,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 75.0,
+     "v": 72.0,
      "n": null,
      "lv": false,
-     "rank": 11,
+     "rank": 17,
      "of": 38
     },
     "H_STAR_RATING": {
-     "v": 4.0,
-     "n": 245,
+     "v": 3.0,
+     "n": 243,
      "lv": false,
-     "rank": 2,
+     "rank": 8,
      "of": 36
     }
    }
@@ -1304,7 +1304,7 @@
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 49.0,
+     "v": 47.0,
      "n": null,
      "lv": false,
      "rank": 38,
@@ -1312,9 +1312,9 @@
     },
     "H_STAR_RATING": {
      "v": 1.0,
-     "n": 1040,
+     "n": 1092,
      "lv": false,
-     "rank": 35,
+     "rank": 33,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1355,15 +1355,15 @@
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 79.0,
+     "v": 80.0,
      "n": null,
      "lv": false,
-     "rank": 7,
+     "rank": 6,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 390,
+     "n": 407,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -1378,10 +1378,10 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 67.0,
+     "v": 68.0,
      "n": null,
      "lv": false,
-     "rank": 26,
+     "rank": 23,
      "of": 38
     },
     "H_RECMND_DY": {
@@ -1392,10 +1392,10 @@
      "of": 38
     },
     "H_STAR_RATING": {
-     "v": 3.0,
-     "n": 882,
+     "v": 2.0,
+     "n": 805,
      "lv": false,
-     "rank": 9,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1429,10 +1429,10 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 75.0,
+     "v": 74.0,
      "n": null,
      "lv": false,
-     "rank": 11,
+     "rank": 9,
      "of": 38
     },
     "H_RECMND_DY": {
@@ -1444,9 +1444,9 @@
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 553,
+     "n": 556,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1480,24 +1480,24 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 60.0,
+     "v": 64.0,
      "n": null,
      "lv": false,
-     "rank": 28,
+     "rank": 26,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 60.0,
+     "v": 64.0,
      "n": null,
      "lv": false,
-     "rank": 28,
+     "rank": 27,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 2.0,
-     "n": 688,
+     "n": 845,
      "lv": false,
-     "rank": 24,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1531,24 +1531,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 69.0,
+     "v": 68.0,
      "n": null,
      "lv": false,
      "rank": 23,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 73.0,
+     "v": 72.0,
      "n": null,
      "lv": false,
-     "rank": 14,
+     "rank": 17,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 792,
+     "n": 771,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1582,7 +1582,7 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 81.0,
+     "v": 80.0,
      "n": null,
      "lv": false,
      "rank": 4,
@@ -1597,9 +1597,9 @@
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 395,
+     "n": 427,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1633,24 +1633,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 71.0,
+     "v": 70.0,
      "n": null,
      "lv": false,
-     "rank": 19,
+     "rank": 22,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 71.0,
+     "v": 74.0,
      "n": null,
      "lv": false,
-     "rank": 21,
+     "rank": 12,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 467,
+     "n": 454,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1684,24 +1684,24 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 69.0,
+     "v": 64.0,
      "n": null,
      "lv": false,
-     "rank": 23,
+     "rank": 26,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 71.0,
+     "v": 69.0,
      "n": null,
      "lv": false,
-     "rank": 21,
+     "rank": 24,
      "of": 38
     },
     "H_STAR_RATING": {
-     "v": 3.0,
-     "n": 129,
+     "v": 2.0,
+     "n": 133,
      "lv": false,
-     "rank": 9,
+     "rank": 22,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1735,17 +1735,17 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 80.0,
-     "n": null,
-     "lv": false,
-     "rank": 5,
-     "of": 38
-    },
-    "H_RECMND_DY": {
      "v": 73.0,
      "n": null,
      "lv": false,
-     "rank": 14,
+     "rank": 12,
+     "of": 38
+    },
+    "H_RECMND_DY": {
+     "v": 72.0,
+     "n": null,
+     "lv": false,
+     "rank": 17,
      "of": 38
     },
     "READM_30_PN": {
@@ -1765,14 +1765,14 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 82.0,
+     "v": 84.0,
      "n": null,
      "lv": false,
      "rank": 3,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 86.0,
+     "v": 88.0,
      "n": null,
      "lv": false,
      "rank": 2,
@@ -1780,7 +1780,7 @@
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 239,
+     "n": 260,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -1802,10 +1802,10 @@
    "focus": false,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 78.0,
+     "v": 79.0,
      "n": null,
      "lv": false,
-     "rank": 6,
+     "rank": 5,
      "of": 38
     },
     "H_RECMND_DY": {
@@ -1817,7 +1817,7 @@
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 596,
+     "n": 639,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -1853,7 +1853,7 @@
    "focus": true,
    "values": {
     "H_HSP_RATING_9_10": {
-     "v": 86.0,
+     "v": 85.0,
      "n": null,
      "lv": false,
      "rank": 2,
@@ -1868,7 +1868,7 @@
     },
     "H_STAR_RATING": {
      "v": 4.0,
-     "n": 462,
+     "n": 488,
      "lv": false,
      "rank": 2,
      "of": 36
@@ -1907,21 +1907,21 @@
      "v": 74.0,
      "n": null,
      "lv": false,
-     "rank": 12,
+     "rank": 9,
      "of": 38
     },
     "H_RECMND_DY": {
-     "v": 74.0,
+     "v": 75.0,
      "n": null,
      "lv": false,
-     "rank": 13,
+     "rank": 10,
      "of": 38
     },
     "H_STAR_RATING": {
      "v": 3.0,
-     "n": 416,
+     "n": 455,
      "lv": false,
-     "rank": 9,
+     "rank": 8,
      "of": 36
     },
     "OVERALL_STAR": {
@@ -1958,7 +1958,7 @@
      "v": 77.0,
      "n": null,
      "lv": false,
-     "rank": 8,
+     "rank": 7,
      "of": 38
     },
     "H_RECMND_DY": {
@@ -1971,7 +1971,288 @@
    }
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "hospital": "St Joseph's Hospital",
+   "system": "Independent / Other",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 2.0,
+   "current": 1.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Yuma Regional Medical Center",
+   "system": "Independent / Other",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 3.0,
+   "current": 2.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Banner Casa Grande Medical Center",
+   "system": "Banner Health",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 58.0,
+   "current": 61.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "Banner Casa Grande Medical Center",
+   "system": "Banner Health",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 57.0,
+   "current": 61.0,
+   "change": 4.0
+  },
+  {
+   "hospital": "Abrazo Central Campus",
+   "system": "Abrazo (Tenet)",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 58.0,
+   "current": 61.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "HonorHealth Tempe Medical Center",
+   "system": "HonorHealth",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 53.0,
+   "current": 56.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "HonorHealth Tempe Medical Center",
+   "system": "HonorHealth",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 2.0,
+   "current": 1.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Kingman Regional Medical Center",
+   "system": "Independent / Other",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 3.0,
+   "current": 2.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Banner Desert Medical Center",
+   "system": "Banner Health",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 2.0,
+   "current": 1.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Fort Defiance Indian Hospital",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 73.0,
+   "current": 68.0,
+   "change": -5.0
+  },
+  {
+   "hospital": "Tuba City Regional Health Care Corporation",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 65.0,
+   "current": 71.0,
+   "change": 6.0
+  },
+  {
+   "hospital": "Chinle Comprehensive Health Care Facility",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 46.0,
+   "current": 49.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "Banner Baywood Medical Center",
+   "system": "Banner Health",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 57.0,
+   "current": 60.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "Western Arizona Regional Medical Center",
+   "system": "Independent / Other",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 2.0,
+   "current": 1.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "The Core Institute Specialty Hospital",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 75.0,
+   "current": 72.0,
+   "change": -3.0
+  },
+  {
+   "hospital": "The Core Institute Specialty Hospital",
+   "system": "Independent / Other",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 4.0,
+   "current": 3.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Whiteriver Phs Indian Hospital",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 65.0,
+   "current": 61.0,
+   "change": -4.0
+  },
+  {
+   "hospital": "Whiteriver Phs Indian Hospital",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 71.0,
+   "current": 66.0,
+   "change": -5.0
+  },
+  {
+   "hospital": "Banner Estrella Medical Center",
+   "system": "Banner Health",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 3.0,
+   "current": 2.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "HonorHealth Four Peaks Medical Center",
+   "system": "HonorHealth",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 60.0,
+   "current": 64.0,
+   "change": 4.0
+  },
+  {
+   "hospital": "HonorHealth Four Peaks Medical Center",
+   "system": "HonorHealth",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 60.0,
+   "current": 64.0,
+   "change": 4.0
+  },
+  {
+   "hospital": "Banner Ironwood Medical Center",
+   "system": "Banner Health",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 71.0,
+   "current": 74.0,
+   "change": 3.0
+  },
+  {
+   "hospital": "Banner Goldfield Medical Center",
+   "system": "Banner Health",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 69.0,
+   "current": 64.0,
+   "change": -5.0
+  },
+  {
+   "hospital": "Banner Goldfield Medical Center",
+   "system": "Banner Health",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 3.0,
+   "current": 2.0,
+   "change": -1.0
+  },
+  {
+   "hospital": "Dignity Health Arizona General Hospital",
+   "system": "Dignity Health",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 80.0,
+   "current": 73.0,
+   "change": -7.0
+  },
+  {
+   "hospital": "Exceptional Community Hospital Yuma",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 80.0,
+   "current": 89.0,
+   "change": 9.0
+  },
+  {
+   "hospital": "Exceptional Community Hospital Yuma",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 77.0,
+   "current": 87.0,
+   "change": 10.0
+  },
+  {
+   "hospital": "Benson Hospital",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 82.0,
+   "current": 79.0,
+   "change": -3.0
+  },
+  {
+   "hospital": "Benson Hospital",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 82.0,
+   "current": 78.0,
+   "change": -4.0
+  },
+  {
+   "hospital": "Little Colorado Medical Center",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 65.0,
+   "current": 62.0,
+   "change": -3.0
+  },
+  {
+   "hospital": "Holy Cross Hospital",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 66.0,
+   "current": 73.0,
+   "change": 7.0
+  },
+  {
+   "hospital": "La Paz Regional Hospital",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 59.0,
+   "current": 64.0,
+   "change": 5.0
+  },
+  {
+   "hospital": "La Paz Regional Hospital",
+   "system": "Independent / Other",
+   "measure": "Would Definitely Recommend (%)",
+   "prior": 68.0,
+   "current": 75.0,
+   "change": 7.0
+  },
+  {
+   "hospital": "Banner Payson Medical Center",
+   "system": "Banner Health",
+   "measure": "HCAHPS Patient Experience Star",
+   "prior": 3.0,
+   "current": 4.0,
+   "change": 1.0
+  },
+  {
+   "hospital": "Mt. Graham Regional Medical Center",
+   "system": "Independent / Other",
+   "measure": "Rated Hospital 9-10 (%)",
+   "prior": 75.0,
+   "current": 72.0,
+   "change": -3.0
+  }
+ ],
  "data_quality": {
   "counts": {
    "PASS": 26,
@@ -2056,7 +2337,7 @@
     "check": "null_rate",
     "dataset": "H_STAR_RATING",
     "status": "PASS",
-    "detail": "25% not reported (limit 45%)"
+    "detail": "24% not reported (limit 45%)"
    },
    {
     "check": "null_rate",
@@ -2110,19 +2391,19 @@
     "check": "reporting_period",
     "dataset": "H_HSP_RATING_9_10",
     "status": "PASS",
-    "detail": "1 distinct period(s), ending 09/30/2025"
+    "detail": "1 distinct period(s), ending 12/31/2025"
    },
    {
     "check": "reporting_period",
     "dataset": "H_RECMND_DY",
     "status": "PASS",
-    "detail": "1 distinct period(s), ending 09/30/2025"
+    "detail": "1 distinct period(s), ending 12/31/2025"
    },
    {
     "check": "reporting_period",
     "dataset": "H_STAR_RATING",
     "status": "PASS",
-    "detail": "1 distinct period(s), ending 09/30/2025"
+    "detail": "1 distinct period(s), ending 12/31/2025"
    },
    {
     "check": "reporting_period",
@@ -2141,6 +2422,11 @@
  "releases": [
   {
    "release_id": "2026-11-10",
+   "source": "cms",
+   "dq_pass": 1
+  },
+  {
+   "release_id": "2026-12-04",
    "source": "cms",
    "dq_pass": 1
   }
@@ -2382,6 +2668,246 @@
   },
   {
    "release_id": "2026-11-10",
+   "health_system": "Valleywise Health",
+   "measure_id": "READM_30_PN",
+   "avg": 18.3
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 56.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "H_RECMND_DY",
+   "avg": 52.25
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "H_STAR_RATING",
+   "avg": 1.5
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "OVERALL_STAR",
+   "avg": 2.25
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "READM_30_HF",
+   "avg": 21.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Abrazo (Tenet)",
+   "measure_id": "READM_30_PN",
+   "avg": 16.93
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 64.08
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "H_RECMND_DY",
+   "avg": 65.38
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "H_STAR_RATING",
+   "avg": 2.23
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "OVERALL_STAR",
+   "avg": 2.92
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "READM_30_HF",
+   "avg": 20.82
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Banner Health",
+   "measure_id": "READM_30_PN",
+   "avg": 17.29
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 73.6
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "H_RECMND_DY",
+   "avg": 75.2
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "H_STAR_RATING",
+   "avg": 3.25
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "OVERALL_STAR",
+   "avg": 4.5
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "READM_30_HF",
+   "avg": 21.15
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Dignity Health",
+   "measure_id": "READM_30_PN",
+   "avg": 17.18
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 71.63
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "H_RECMND_DY",
+   "avg": 72.38
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "H_STAR_RATING",
+   "avg": 2.75
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "OVERALL_STAR",
+   "avg": 3.29
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "READM_30_HF",
+   "avg": 20.68
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "HonorHealth",
+   "measure_id": "READM_30_PN",
+   "avg": 17.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Independent / Other",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 76.67
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Independent / Other",
+   "measure_id": "H_RECMND_DY",
+   "avg": 77.83
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Independent / Other",
+   "measure_id": "H_STAR_RATING",
+   "avg": 3.8
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Independent / Other",
+   "measure_id": "OVERALL_STAR",
+   "avg": 4.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 91.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "H_RECMND_DY",
+   "avg": 93.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "H_STAR_RATING",
+   "avg": 5.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "OVERALL_STAR",
+   "avg": 5.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "READM_30_HF",
+   "avg": 19.8
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Mayo Clinic",
+   "measure_id": "READM_30_PN",
+   "avg": 16.8
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Valleywise Health",
+   "measure_id": "H_HSP_RATING_9_10",
+   "avg": 73.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Valleywise Health",
+   "measure_id": "H_RECMND_DY",
+   "avg": 71.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Valleywise Health",
+   "measure_id": "H_STAR_RATING",
+   "avg": 3.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Valleywise Health",
+   "measure_id": "OVERALL_STAR",
+   "avg": 1.0
+  },
+  {
+   "release_id": "2026-12-04",
+   "health_system": "Valleywise Health",
+   "measure_id": "READM_30_HF",
+   "avg": 20.9
+  },
+  {
+   "release_id": "2026-12-04",
    "health_system": "Valleywise Health",
    "measure_id": "READM_30_PN",
    "avg": 18.3

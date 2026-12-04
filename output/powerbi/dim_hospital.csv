@@ -87,7 +87,7 @@ facility_id,facility_name,city,county,hospital_type,ownership,health_system,is_f
 031320,San Carlos Apache Healthcare Corporation,Peridot,Gila,Critical Access Hospitals,Tribal,Independent / Other,0,0
 033302,Phoenix Children's Hospital,Phoenix,Maricopa,Childrens,Voluntary non-profit - Private,Independent / Other,0,0
 034004,Banner Behavioral Health Hospital,Scottsdale,Maricopa,Psychiatric,Voluntary non-profit - Private,Independent / Other,0,0
-034013,College Medical Center Phoenix,Phoenix,Maricopa,Psychiatric,Proprietary,Independent / Other,0,0
+034013,College Medical Center Phoenix Llc,Phoenix,Maricopa,Psychiatric,Proprietary,Independent / Other,0,0
 034020,Haven Behavioral Hospital Of Phoenix,Phoenix,Maricopa,Psychiatric,Proprietary,Independent / Other,0,0
 034021,Arizona State Hospital,Phoenix,Maricopa,Psychiatric,Government - State,Independent / Other,0,0
 034022,Sonora Behavioral Health Hospital,Tucson,Pima,Psychiatric,Proprietary,Independent / Other,0,0
